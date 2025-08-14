@@ -1,0 +1,9 @@
+Things you can do.. raw articles. How you can save. Offline pwa.
+
+# Is there a phone app?
+
+Yes. But you wont find it in any stores. You can install it right from this web page. Instructions...
+
+If you want to learn more about how the app was made [visit github](https://github.com/jonocodes/savr/)...
+
+If you have issues...
