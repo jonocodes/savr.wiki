@@ -22,4 +22,4 @@ However, in the process of cleaning out the ads and unnecessary styling, some ar
 ## Is there a phone app?
 Yes. But you wont find it in any app store. You can install it right from this web page. On iOS open this site in Safari, or on Android open it in Google Chrome. The page will then say it can be installed as an app.
 
-If you want to learn more about how the app was made [[visit github](https://github.com/jonocodes/savr/)](https://github.com/jonocodes/savr/). If you have issues or some articles are not rendering right, please [[let me know](https://github.com/jonocodes/savr/issues)](https://github.com/jonocodes/savr/issues).
+If you want to learn more about how the app was made [see the Readme](https://github.com/jonocodes/savr/). If you have issues or some articles are not rendering right, please [let me know](https://github.com/jonocodes/savr/issues).
