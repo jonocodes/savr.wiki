@@ -13,7 +13,7 @@ If you regularly use a desktop web browser, you can use the bookmarklet (found o
 ### On Android mobile
 Once you have installed Savr as an app (see below) you can "Share" from any app/browser on your phone directly to Savr.	
 ### On iOS
-Apple makes this tricky, but I'm looking into workarounds. For now use, the first method mentioned above.
+Apple makes this tricky, but you can [try a workaround mentioned here](https://github.com/jonocodes/savr?tab=readme-ov-file#ios).
 
 ## How to read articles
 When you click a saved article to read, you will see a clean, uncluttered version of the article. All the content and images are saved to your device so you don't need an internet connection.
